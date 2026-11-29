@@ -30,20 +30,20 @@
 </head>
 <body>
     <div class="container">
-        <nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+        <nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></nav>
         <header>
             <h1>🇮🇹 ItalyDocsHelper Privacy Policy</h1>
             <p class="effective-date">Effective Date: October 24, 2026</p>
         </header>
 
         <div class="highlight-box">
-            <p><strong>🔒 In short:</strong> Your form answers and the PDFs you create are saved only on your device. We have no server that stores your documents. A few features send text to outside services so they can work; this policy lists each one, what is sent and how to avoid it.</p>
+            <p><strong>🔒 In short:</strong> Your form answers and the PDFs you create are saved only on your device. We have no server that stores your documents. A few features send text to our service providers only when you use those features; see below for details.</p>
         </div>
 
         <section>
             <h2>1. Introduction</h2>
-            <p>ItalyDocsHelper helps people in Italy who do not speak Italian understand and prepare Italian documents. It is an independent app, <strong>not affiliated with the Italian government or any public body</strong>. It produces drafts only, which you print, sign and submit yourself through official channels.</p>
-            <p>We process personal data in accordance with the General Data Protection Regulation (GDPR) (Regulation (EU) 2016/679). This policy explains what stays on your device, what is sent to third-party services and why, and what we keep.</p>
+            <p>ItalyDocsHelper helps people in Italy who do not speak Italian understand and prepare Italian documents. It is an independent app, <strong>not affiliated with the Italian government</strong>.</p>
+            <p>We process personal data in accordance with the General Data Protection Regulation (GDPR) (Regulation (EU) 2016/679). This policy explains what stays on your device, what is sent to other services, and your rights.</p>
         </section>
 
         <section>
@@ -57,12 +57,12 @@
         <section>
             <h2>3. What Stays On Your Device</h2>
             <ul>
-                <li><strong>Your form answers</strong> (for example name, date of birth, address, codice fiscale, passport and permit details) for the Permesso di Soggiorno kit and the other forms.</li>
-                <li><strong>The PDFs you generate.</strong> They are saved in the app's storage on your device and stay there until you delete them or uninstall the app. On iPhone they also appear in the Files app.</li>
+                <li><strong>Your form answers</strong> (for example name, date of birth, address, codice fiscale, passport and permit details) for the Permesso di Soggiorno kit and the other forms are stored only on your device.</li>
+                <li><strong>The PDFs you generate.</strong> They are saved in the app's storage on your device and stay there until you delete them or uninstall the app. On iPhone they also appear in Files if you choose to save or share them there.</li>
                 <li><strong>Text recognition (OCR)</strong> of photos you take or import, done with Google ML Kit models that run on the device. Photos are not uploaded for OCR.</li>
                 <li><strong>Your settings</strong>, the assistant chat history, your assistant permission choice and its daily usage counter.</li>
             </ul>
-            <p>We do not upload, store or back up your documents, scans, photos, form answers or PDFs on any server we control. They are shared only when you choose to share them, for example through the system share sheet.</p>
+            <p>We do not upload, store or back up your documents, scans, photos, form answers or PDFs on any server we control. They are shared only when you choose to share them, for example through your device's share function.</p>
         </section>
 
         <section>
@@ -70,7 +70,7 @@
             <p>Some features cannot work on the device alone. When you use one of them, the data below is sent over an encrypted connection.</p>
             <table>
                 <tr><th>Feature</th><th>What is sent</th><th>To whom</th></tr>
-                <tr><td>AI Assistant (Android and iPhone), <strong>only after you tap Allow</strong></td><td>The question you type, your previous question and answer in that chat, and public text from official websites used to write the answer</td><td>OpenRouter, Inc. (USA), a third-party AI service, which passes it to the company running the AI model. The app asks OpenRouter to use only companies that do not store it or train on it.</td></tr>
+                <tr><td>AI Assistant (Android and iPhone), <strong>only after you tap Allow</strong></td><td>The question you type, your previous question and answer in that chat, and public text from official websites used as context.</td><td>OpenRouter and the AI model provider</td></tr>
                 <tr><td>Translate Document (Android only)</td><td>The recognised text of the document, not the photo</td><td>Google (Gemini, with Google Translate as backup)</td></tr>
                 <tr><td>Scan Form / ID or passport scan (Android only)</td><td>The recognised text, not the photo</td><td>Google Gemini</td></tr>
                 <tr><td>Usage statistics and crash reports</td><td>Anonymous events and crash data (see section 6)</td><td>Google Firebase</td></tr>
@@ -78,18 +78,18 @@
 
             <h3>a. The AI Assistant</h3>
             <ul>
-                <li><strong>What is sent:</strong> the question you type, your previous question and the assistant's previous answer in the same chat, and public text from official Italian websites that the app uses to write the answer. Before sending, the app removes things that look like a codice fiscale, a document number, a phone number or an e-mail address. You should still not type personal data into the assistant.</li>
+                <li><strong>What is sent:</strong> the question you type, your previous question and the assistant's previous answer in the same chat, and public text from official Italian websites that the app retrieves to help answer you.</li>
                 <li><strong>What is never sent:</strong> your form answers, your saved PDFs and your photos.</li>
-                <li><strong>Who receives it:</strong> OpenRouter, Inc. (USA), a third-party AI service, which passes it to the company running the AI model that writes the answer. The app asks OpenRouter to route the question only to companies that do not store it or use it to train their models (OpenRouter's <code>data_collection: deny</code> setting). See <a href="https://openrouter.ai/privacy">OpenRouter's privacy policy</a>.</li>
+                <li><strong>Who receives it:</strong> OpenRouter, Inc. (USA), a third-party AI service, which passes it to the company running the AI model that writes the answer. The app asks OpenRouter to use providers with privacy protections.</li>
                 <li><strong>How it is collected:</strong> only when you type or tap a question in the assistant and send it.</li>
                 <li><strong>How it is used:</strong> only to write the answer you asked for. We do not store your questions on any server, do not sell them, and do not use them for advertising or profiling.</li>
-                <li><strong>Your permission comes first.</strong> When you open the assistant, a dialog explains what is sent and to whom. Nothing is sent unless you tap Allow. You can take the permission back at any time with the shield button on the assistant screen; the app then asks again before sending anything. If no AI service is available, the assistant answers from notes stored in the app and sends nothing.</li>
-                <li><strong>Equal protection:</strong> we share assistant questions only with OpenRouter, which handles them under its privacy policy and terms with protection equal to that described here, and the app allows only model providers that do not retain or train on them.</li>
-                <li>To check its answers, the app also downloads public pages from official websites (for example portaleimmigrazione.it, poliziadistato.it, agenziaentrate.gov.it). Those requests contain no information about you.</li>
+                <li><strong>Your permission comes first.</strong> When you open the assistant, a dialog explains what is sent and to whom. Nothing is sent unless you tap Allow. You can take the permission back at any time.</li>
+                <li><strong>Equal protection:</strong> we share assistant questions only with OpenRouter, which handles them under its privacy policy and terms with protection equal to that described here.</li>
+                <li>To check its answers, the app also downloads public pages from official websites (for example portaleimmigrazione.it, poliziadistato.it, agenziaentrate.gov.it). Those requests do not include your identity or form data.</li>
             </ul>
 
             <h3>b. Translation and scanning (Android only)</h3>
-            <p>The recognised text can contain personal data such as names, dates of birth and document numbers. It is used only to return the result to you and is not stored by us. Google processes it as our service provider under its API terms. If you prefer not to send text to Google, fill the form by hand instead of using these features. These two features are not available in the iPhone version.</p>
+            <p>The recognised text can contain personal data such as names, dates of birth and document numbers. It is used only to return the result to you and is not stored by us. Google processes it under its own terms and privacy policy.</p>
 
             <p><strong>Legal basis:</strong> performance of the service you request (Article 6(1)(b) GDPR); for the AI Assistant, your consent (Article 6(1)(a) GDPR).</p>
         </section>
@@ -97,19 +97,19 @@
         <section>
             <h2>5. Accounts And Purchases</h2>
             <p>The current version has <strong>no sign-up and no purchases</strong>: we do not collect your name or e-mail address, and we never see payment details.</p>
-            <p>If you signed in with an earlier version, your name and e-mail address are kept in Firebase (Google Cloud) until you delete your account from Profile &gt; Delete account, or ask us by e-mail. If accounts or paid features return in a later version, this policy will be updated first.</p>
+            <p>If you signed in with an earlier version, your name and e-mail address are kept in Firebase (Google Cloud) until you delete your account from Profile &gt; Delete account, or ask us to delete it.</p>
         </section>
 
         <section>
             <h2>6. Analytics And Crash Reports</h2>
-            <p>We use Firebase Analytics and Crashlytics to see which features are used and to fix crashes (for example "form opened", "PDF exported"). These events contain <strong>no document content and nothing you type into forms</strong>. They may include device model, OS version and a random installation identifier. We do not use them for advertising and we do not track you across other apps or websites.</p>
+            <p>We use Firebase Analytics and Crashlytics to see which features are used and to fix crashes (for example "form opened", "PDF exported"). These events contain no document content, form answers, or identifying information such as your name or e-mail. You can turn analytics off in your device settings where available.</p>
         </section>
 
         <section>
             <h2>7. Data Retention</h2>
             <ul>
                 <li><strong>Form answers and PDFs:</strong> kept on your device until you delete them or uninstall the app. Never stored by us.</li>
-                <li><strong>Assistant questions:</strong> not stored by us. The chat history stays on your device and you can clear it on the assistant screen. The app asks OpenRouter to use only model providers that do not retain your questions; OpenRouter's own handling follows its privacy policy.</li>
+                <li><strong>Assistant questions:</strong> not stored by us. The chat history stays on your device and you can clear it on the assistant screen. The app asks OpenRouter to use only providers with privacy protection.</li>
                 <li><strong>Text sent to Google for translation or scanning:</strong> not retained by us; returned to you and discarded.</li>
                 <li><strong>Analytics:</strong> kept by Firebase for up to 14 months.</li>
             </ul>
@@ -117,7 +117,7 @@
 
         <section>
             <h2>8. Sharing And International Transfers</h2>
-            <p>We do not sell your data and we do not share it with advertisers. The only recipients are the service providers named in section 4. OpenRouter and Google may process data on servers outside the European Union, including in the United States, under their own GDPR safeguards (such as Standard Contractual Clauses).</p>
+            <p>We do not sell your data and we do not share it with advertisers. The only recipients are the service providers named in section 4. OpenRouter and Google may process data on servers outside the European Economic Area. Where required, appropriate safeguards apply to those transfers.</p>
         </section>
 
         <section>
@@ -126,14 +126,14 @@
             <ul>
                 <li><strong>Data on your device:</strong> you control it. Edit or delete it in the app, or uninstall the app to remove everything.</li>
                 <li><strong>Assistant consent:</strong> withdraw it with the shield button on the assistant screen.</li>
-                <li><strong>Anything else:</strong> e-mail us at <a href="mailto:swdeveloper.sa@gmail.com">swdeveloper.sa@gmail.com</a>. Since we do not store your documents, there is no document data for us to provide or delete.</li>
+                <li><strong>Anything else:</strong> e-mail us at <a href="mailto:swdeveloper.sa@gmail.com">swdeveloper.sa@gmail.com</a>. Since we do not store your documents, there is no document copy for us to delete.</li>
             </ul>
             <p>You also have the right to lodge a complaint with your supervisory authority. In Italy this is the Garante per la protezione dei dati personali.</p>
         </section>
 
         <section>
             <h2>10. Camera And Photo Permissions</h2>
-            <p>Where the app asks for the camera or your photos, it is only to photograph or pick a document you choose. Text recognition runs on the device and the photo is not uploaded. The app does not read your photo library in the background.</p>
+            <p>Where the app asks for the camera or your photos, it is only to photograph or pick a document you choose. Text recognition runs on the device and the photo is not uploaded. The app does not access your camera or photos in the background.</p>
         </section>
 
         <section>
